@@ -1,0 +1,21 @@
+
+> edupath-ai-mvp@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.100.32:3000
+- Environments: .env.local
+
+✓ Starting...
+✓ Ready in 671ms
+ GET /login?next=/ 200 in 1989ms (compile: 1836ms, render: 153ms)
+ GET / 307 in 450ms (compile: 395ms, render: 56ms)
+ GET /lesson/L001 307 in 675ms (compile: 590ms, render: 85ms)
+ GET /lesson/m1-l1 307 in 114ms (compile: 11ms, render: 102ms)
+ GET /quiz/1 307 in 694ms (compile: 620ms, render: 73ms)
+ GET / 200 in 56ms (compile: 3ms, render: 53ms)
+ GET /lesson/m1-l1 200 in 56ms (compile: 7ms, render: 50ms)
+ GET /dashboard 200 in 297ms (compile: 239ms, render: 58ms)
+ GET /quiz/1 200 in 35ms (compile: 7ms, render: 27ms)
+[?25h

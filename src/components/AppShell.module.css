@@ -1,0 +1,63 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+    background: var(--bg-gradient), var(--bg);
+}
+
+.contentArea {
+    flex: 1;
+    margin-left: 220px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+    padding: 28px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main>* {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* Full bleed mode - no padding, content fills entire area */
+.fullBleed {
+    padding: 0;
+    align-items: stretch;
+}
+
+.fullBleed>* {
+    max-width: none;
+    margin: 0;
+}
+
+@media (max-width: 1400px) {
+    .main {
+        padding: 24px 32px;
+    }
+
+    .fullBleed {
+        padding: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .contentArea {
+        margin-left: 0;
+    }
+
+    .main {
+        padding: 20px 16px;
+        max-width: 100vw;
+    }
+
+    .fullBleed {
+        padding: 0;
+    }
+}

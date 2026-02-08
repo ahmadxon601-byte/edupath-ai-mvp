@@ -1,0 +1,1167 @@
+{
+    "track": {
+        "id": "it-foundation",
+        "title": "IT Foundation (Uzbek) — 2 modul MVP",
+        "language": "uz",
+        "rules": {
+            "lessonBatchSize": 10,
+            "quizRequiredToUnlockNextBatch": true,
+            "quizPassScorePercent": 70,
+            "quizQuestionsCount": 10,
+            "retryAllowed": true
+        }
+    },
+    "modules": [
+        {
+            "moduleId": 1,
+            "title": "Kompyuter asoslari",
+            "description": "Kompyuter, apparat qismlar, OS, xavfsizlik va IT yo‘nalishlarining bazasi.",
+            "lessons": [
+                {
+                    "id": "L001",
+                    "moduleId": 1,
+                    "order": 1,
+                    "title": "Kompyuter nima va IT nima?",
+                    "summary": "Kompyuter va IT tushunchalarini aniq ajratasiz, IT yo‘nalishlari xaritasini ko‘rasiz.",
+                    "content": "Kompyuter — ma’lumotni qabul qiladi, qayta ishlaydi va natija beradi.\n\nIT (Information Technology) — ma’lumot bilan ishlaydigan texnologiyalar majmui: dasturiy ta’minot (software), apparat (hardware), tarmoq (network), ma’lumotlar bazasi, xavfsizlik va boshqalar.\n\nAmaliy misol:\n- Telefoningiz ham kompyuter: u ham data qabul qiladi (kamera, sensor), ishlov beradi (CPU), saqlaydi (storage).\n\nXulosa:\n- IT — faqat “dasturlash” emas. Dasturlash IT’ning bir bo‘lagi xolos.",
+                    "keyPoints": [
+                        "Kompyuter = input → process → output",
+                        "IT = data bilan ishlash ekotizimi",
+                        "IT yo‘nalishlari: web, mobile, data, cyber, devops"
+                    ],
+                    "practice": [
+                        "Kompyuterning 3 bosqichini (input/process/output) real hayotdan 2 misol bilan yozing.",
+                        "IT yo‘nalishlaridan sizga qaysi biri qiziq, 1 sababini yozing."
+                    ],
+                    "tags": [
+                        "foundation",
+                        "intro"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L002",
+                    "moduleId": 1,
+                    "order": 2,
+                    "title": "Hardware va Software farqi",
+                    "summary": "Apparat va dasturiy ta’minot farqini misollar bilan tushunasiz.",
+                    "content": "Hardware — qo‘l bilan ushlab bo‘ladigan qism: CPU, RAM, disk, monitor, klaviatura.\n\nSoftware — ishlaydigan dastur: Windows, browser, Telegram, Word.\n\nMuhim:\n- Hardware “temir” bo‘lsa, software — “qoidalar va buyruqlar”.\n- Ikkalasi bir-birisiz ishlamaydi.",
+                    "keyPoints": [
+                        "Hardware = fizik",
+                        "Software = dastur",
+                        "OS = hardware va app o‘rtasida ko‘prik"
+                    ],
+                    "practice": [
+                        "Kompyuteringizda 5 ta software, 5 ta hardware misolini yozing."
+                    ],
+                    "tags": [
+                        "hardware",
+                        "software"
+                    ],
+                    "estimatedMinutes": 8
+                },
+                {
+                    "id": "L003",
+                    "moduleId": 1,
+                    "order": 3,
+                    "title": "CPU, RAM, Storage (SSD/HDD) qanday ishlaydi?",
+                    "summary": "CPU, RAM va disk vazifasini real analogiyalar bilan tushunasiz.",
+                    "content": "CPU — miya: hisob-kitob va buyruqlarni bajaradi.\nRAM — stol: ish jarayonida tez-tez kerak bo‘ladigan narsalar shu yerda turadi.\nStorage — ombor: fayllar doimiy saqlanadi.\n\nSSD vs HDD:\n- SSD tezroq (tez ochiladi), kam shovqin.\n- HDD sekinroq, lekin katta hajm arzon bo‘lishi mumkin.\n\nAmaliy:\n- Chrome 20 ta tab ochsangiz RAM tez to‘ladi.\n- Disk to‘lsa kompyuter sekinlashadi.",
+                    "keyPoints": [
+                        "CPU = ishlov",
+                        "RAM = vaqtincha tezkor",
+                        "SSD/HDD = doimiy saqlash"
+                    ],
+                    "practice": [
+                        "Kompyuteringiz RAM va disk hajmini tekshirib yozing (Settings/System yoki This PC)."
+                    ],
+                    "tags": [
+                        "hardware"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L004",
+                    "moduleId": 1,
+                    "order": 4,
+                    "title": "Bit, Bayt, KB/MB/GB va internet tezligi",
+                    "summary": "Hajm (MB) va tezlik (Mbps) farqini chalkashtirmaysiz.",
+                    "content": "1 bayt = 8 bit.\nFayl hajmi odatda MB/GB bilan o‘lchanadi.\nInternet tezligi ko‘pincha Mbps (megabit per second) bilan keladi.\n\nMisol:\n- 80 Mbps internet = taxminan 10 MB/s atrofida yuklash (ideal holatda).\n\nNega farq qiladi?\n- 1 Byte = 8 bit.\n- Protokol va tarmoq yo‘qotishlari ham bo‘ladi.",
+                    "keyPoints": [
+                        "1B=8bit",
+                        "Hajm≠tezlik",
+                        "Mbps → MB/s ga taxminiy o‘tish"
+                    ],
+                    "practice": [
+                        "Telefoningiz internet tezligini o‘lchang (speedtest) va Mbps natijasini MB/s ga taxminiy aylantiring."
+                    ],
+                    "tags": [
+                        "basics"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L005",
+                    "moduleId": 1,
+                    "order": 5,
+                    "title": "Input/Output qurilmalar va portlar",
+                    "summary": "Kirish/chiqish qurilmalar va USB/HDMI/LAN vazifasini bilasiz.",
+                    "content": "Input (kiritish): klaviatura, sichqoncha, mikrofon, kamera.\nOutput (chiqarish): monitor, printer, karnay.\n\nPortlar:\n- USB: ko‘p qurilmalar (flash, mouse, keyboard)\n- HDMI/DP: video/audio\n- LAN (Ethernet): kabel orqali internet\n\nEslatma:\n- Touchscreen — ham input, ham output.",
+                    "keyPoints": [
+                        "Input/Output",
+                        "USB/HDMI/LAN",
+                        "Touchscreen = ikkalasi"
+                    ],
+                    "practice": [
+                        "Kompyuteringizdagi 3 ta portni topib, nima uchun ishlatilishini yozing."
+                    ],
+                    "tags": [
+                        "hardware",
+                        "network"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L006",
+                    "moduleId": 1,
+                    "order": 6,
+                    "title": "Operatsion tizim (OS) nima va nima qiladi?",
+                    "summary": "OS vazifasini: resurs boshqarish, fayl tizimi, interfeys sifatida tushunasiz.",
+                    "content": "Operatsion tizim (Windows/Linux/macOS) — kompyuter resurslarini boshqaradi:\n- CPU vaqtini taqsimlaydi\n- RAMni boshqaradi\n- diskdagi fayl tizimini yuritadi\n- qurilmalar bilan ishlaydi (drayver)\n\nUI turlari:\n- GUI (grafik)\n- CLI (terminal)\n\nDasturchi uchun:\n- CLI bilan ishlash tezlik beradi.",
+                    "keyPoints": [
+                        "OS = resurs boshqaruv",
+                        "GUI/CLI",
+                        "Fayl tizimi"
+                    ],
+                    "practice": [
+                        "OS nomini va versiyasini toping (Windows: winver)."
+                    ],
+                    "tags": [
+                        "os"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L007",
+                    "moduleId": 1,
+                    "order": 7,
+                    "title": "Dastur, drayver va update",
+                    "summary": "App, driver va update o‘rtasini aniq ajratasiz.",
+                    "content": "App (dastur) — foydalanuvchi vazifasini bajaradi (browser, editor).\nDriver — OS va qurilma o‘rtasida aloqa qiladi.\nUpdate — tizim/dastur xatolari va xavfsizlik yamoqlarini tuzatadi.\n\nMuhim:\n- Updateni kechiktirish xavfsizlik riskini oshiradi.\n- Drayver muammosi bo‘lsa qurilma ishlamasligi mumkin (masalan printer).",
+                    "keyPoints": [
+                        "App vs Driver",
+                        "Update = patch",
+                        "Xavfsizlik"
+                    ],
+                    "practice": [
+                        "Kompyuteringizda oxirgi update qachon bo‘lganini tekshiring."
+                    ],
+                    "tags": [
+                        "os",
+                        "security"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L008",
+                    "moduleId": 1,
+                    "order": 8,
+                    "title": "Kompyuter xavfsizligi: phishing, parol, backup",
+                    "summary": "Bazaviy cyber gigiyena: link, parol, zaxira odatlari.",
+                    "content": "Eng ko‘p zarar — phishingdan: soxta link orqali login/parol o‘g‘irlanadi.\n\nBazaviy qoidalar:\n1) Kuchli parol + 2FA\n2) Shubhali linklarni bosmaslik\n3) Faylni manbadan tekshirish\n4) Backup (3-2-1) odati\n\nAntivirus foydali, lekin yetarli emas — odat va ehtiyotkorlik eng kuchli himoya.",
+                    "keyPoints": [
+                        "Phishing",
+                        "2FA",
+                        "Backup 3-2-1"
+                    ],
+                    "practice": [
+                        "1 ta kuchli parol qoidasi yozing (misol: 12+ belgi, aralash).",
+                        "Soxta linkni qanday ajratishni 2 belgi bilan yozing."
+                    ],
+                    "tags": [
+                        "security"
+                    ],
+                    "estimatedMinutes": 11
+                },
+                {
+                    "id": "L009",
+                    "moduleId": 1,
+                    "order": 9,
+                    "title": "To‘g‘ri izlash: Google qidiruv usullari",
+                    "summary": "IT’da tez o‘sish = to‘g‘ri qidirish. Operatorlar va docs bilan ishlaysiz.",
+                    "content": "Yaxshi qidiruv qoidasi:\n- xatoni aynan ko‘chiring (error message)\n- texnologiya nomini qo‘shing\n- official docs’ni ustun qo‘ying\n\nFoydali operatorlar:\n- \"...\" aniq ibora\n- site:domain.com faqat shu saytdan izlash\n\nMisol:\n\"ENOENT package.json\" site:npmjs.com",
+                    "keyPoints": [
+                        "Exact phrase",
+                        "site:",
+                        "Official docs"
+                    ],
+                    "practice": [
+                        "Biror xato matnini qidirib, 2 ta manba toping: 1) official 2) blog. Farqini yozing."
+                    ],
+                    "tags": [
+                        "research"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L010",
+                    "moduleId": 1,
+                    "order": 10,
+                    "title": "IT yo‘nalishlari va yo‘l xaritasi",
+                    "summary": "Frontend/backend/devops/cyber/data yo‘nalishlarini tushunasiz, o‘zingizga yo‘l tanlaysiz.",
+                    "content": "Frontend — UI/UX, brauzer.\nBackend — server, API, DB.\nDevOps — deploy, monitoring, infra.\nCyber — himoya, audit, incident.\nData/AI — tahlil, model, ma’lumot.\n\nMVP qurish uchun:\n- Frontend + Backend + DB minimal tushuncha yetadi.\n\nSiz (EduPath) uchun: frontend (Next.js) + backend (Node) + DB (keyinroq).",
+                    "keyPoints": [
+                        "Yo‘nalishlar xaritasi",
+                        "MVP uchun minimal stack",
+                        "Sizning loyiha yo‘li"
+                    ],
+                    "practice": [
+                        "Sizga eng yaqin 2 yo‘nalishni yozing va nima uchunligini 2 qatorda tushuntiring."
+                    ],
+                    "tags": [
+                        "intro"
+                    ],
+                    "estimatedMinutes": 10
+                }
+            ],
+            "quiz": {
+                "id": "QZ01",
+                "moduleId": 1,
+                "title": "Modul 1 testi (10 savol)",
+                "passScorePercent": 70,
+                "questions": [
+                    {
+                        "id": "QZ01-1",
+                        "type": "mcq",
+                        "question": "IT nimani anglatadi?",
+                        "options": [
+                            "Information Technology",
+                            "Internet Tools",
+                            "Input Text",
+                            "Interface Theme"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-2",
+                        "type": "mcq",
+                        "question": "Hardware nimaga kiradi?",
+                        "options": [
+                            "CPU",
+                            "Browser",
+                            "Telegram",
+                            "Word"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-3",
+                        "type": "mcq",
+                        "question": "Software misoli qaysi?",
+                        "options": [
+                            "Windows",
+                            "Monitor",
+                            "Klaviatura",
+                            "SSD"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-4",
+                        "type": "mcq",
+                        "question": "CPU vazifasi nima?",
+                        "options": [
+                            "Hisob-kitob va buyruqlarni bajarish",
+                            "Fayllarni doimiy saqlash",
+                            "Internet tarqatish",
+                            "Rasm chizish"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-5",
+                        "type": "mcq",
+                        "question": "RAM nima uchun kerak?",
+                        "options": [
+                            "Vaqtincha tezkor xotira",
+                            "Doimiy saqlash",
+                            "Elektr quvvat manbai",
+                            "Internet tezligini oshirish"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-6",
+                        "type": "mcq",
+                        "question": "1 bayt necha bit?",
+                        "options": [
+                            "8",
+                            "4",
+                            "16",
+                            "2"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-7",
+                        "type": "mcq",
+                        "question": "OS (operatsion tizim) nima qiladi?",
+                        "options": [
+                            "Resurslarni boshqaradi",
+                            "Faqat internet beradi",
+                            "Faqat o\u0027yin ishga tushiradi",
+                            "Faqat klaviatura ishlatadi"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-8",
+                        "type": "mcq",
+                        "question": "Phishing nima?",
+                        "options": [
+                            "Soxta link orqali ma\u0027lumot o\u0027g\u0027irlash",
+                            "Diskni tozalash",
+                            "Faylni zaxiralash",
+                            "Internet tezligini oshirish"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-9",
+                        "type": "mcq",
+                        "question": "SSD va HDD farqi haqida to\u0027g\u0027ri gap?",
+                        "options": [
+                            "SSD tezroq",
+                            "HDD har doim tezroq",
+                            "Ikkalasi bir xil",
+                            "SSD faqat serverda bo\u0027ladi"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ01-10",
+                        "type": "mcq",
+                        "question": "Input/Outputga to\u0027g\u0027ri misol qaysi?",
+                        "options": [
+                            "Klavitura - input, monitor - output",
+                            "Monitor - input, klaviatura - output",
+                            "Printer - input",
+                            "Mikrofon - output"
+                        ],
+                        "answerIndex": 0
+                    }
+                ]
+            },
+            "id": 1
+        },
+        {
+            "moduleId": 2,
+            "title": "Operatsion tizim va fayllar",
+            "description": "Fayl/papka, path, terminal buyruqlari, permissions va backup odatlari.",
+            "lessons": [
+                {
+                    "id": "L011",
+                    "moduleId": 2,
+                    "order": 1,
+                    "title": "Fayl va papka (folder) tushunchasi",
+                    "summary": "Fayl/papka tuzilmasini, tartib va nomlash qoidalarini o‘rganasiz.",
+                    "content": "Fayl — ma’lumot saqlanadigan birlik (rasm, video, doc, kod).\nPapka (folder) — fayllarni tartiblash uchun konteyner.\n\nNega tartib muhim?\n- Keyin topish oson\n- Loyiha strukturasini tushunish oson\n\nNomlash qoidasi (oddiy):\n- bo‘sh joy o‘rniga \u0027-\u0027 yoki \u0027_\u0027 ishlatish\n- mantiqiy va qisqa nom",
+                    "keyPoints": [
+                        "Fayl",
+                        "Papka",
+                        "Nomlash"
+                    ],
+                    "practice": [
+                        "Kompyuteringizda \u0027EduPath\u0027 nomli papka oching va ichida 3 ta papka yarating: data, docs, assets."
+                    ],
+                    "tags": [
+                        "os",
+                        "files"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L012",
+                    "moduleId": 2,
+                    "order": 2,
+                    "title": "Path: absolute va relative",
+                    "summary": "Absolute/relative path farqini tushunasiz va amaliy ishlatasiz.",
+                    "content": "Absolute path — ildizdan boshlanadi.\n- Windows: C:\\Users\\...\n- Linux/macOS: /home/user/...\n\nRelative path — joriy joydan boshlanadi.\n- ./ (joriy)\n- ../ (bitta yuqoriga)\n\nDasturchilikda nega kerak?\n- import yo‘llari\n- fayl o‘qish/yozish\n- terminalda yurish",
+                    "keyPoints": [
+                        "Absolute",
+                        "Relative",
+                        "./ va ../"
+                    ],
+                    "practice": [
+                        "Bir papkadan ichkariga cd qiling, keyin ../ bilan orqaga qayting (terminalda)."
+                    ],
+                    "tags": [
+                        "cli",
+                        "files"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L013",
+                    "moduleId": 2,
+                    "order": 3,
+                    "title": "Fayl kengaytmalari (.txt, .jpg, .exe) va xavf",
+                    "summary": "Extension nima, nima uchun faqat extensionga ishonib bo‘lmasligini bilasiz.",
+                    "content": "Kengaytma fayl turini bildiradi: .txt matn, .jpg rasm, .pdf hujjat.\n\nXavfsizlik:\n- Zararli fayl o‘zini rasmdek ko‘rsatishi mumkin.\n- Windows’da ba’zan extension yashirin bo‘ladi.\n\nQoidalar:\n- Noma’lum manbadan .exe/.bat/.js fayllarni ochmang.\n- Link va fayl manbasini tekshiring.",
+                    "keyPoints": [
+                        "Extensions",
+                        "Hidden extensions",
+                        "Zararli fayl riski"
+                    ],
+                    "practice": [
+                        "Windows’da file extension ko‘rinishini yoqing (Explorer settings) va tekshirib ko‘ring."
+                    ],
+                    "tags": [
+                        "files",
+                        "security"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L014",
+                    "moduleId": 2,
+                    "order": 4,
+                    "title": "Windows va Linux: farq va qayerda ishlatiladi",
+                    "summary": "Nega serverlarda Linux ko‘p, desktopda Windows ko‘p ekanini tushunasiz.",
+                    "content": "Windows — desktopda juda keng.\nLinux — server, devops, backend va cloud’da kuchli.\n\nLinux afzallik:\n- barqarorlik\n- resursni yaxshi boshqarish\n- terminal va avtomatlashtirish\n\nSizga MVP’da kerak:\n- kamida terminal asoslari va path tushunchasi.",
+                    "keyPoints": [
+                        "Windows desktop",
+                        "Linux server/dev",
+                        "Terminal muhim"
+                    ],
+                    "practice": [
+                        "Sizda Windows bo‘lsa: PowerShell oching. Linux bo‘lsa: Terminal oching."
+                    ],
+                    "tags": [
+                        "os"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L015",
+                    "moduleId": 2,
+                    "order": 5,
+                    "title": "Terminal: nima uchun kerak va qanday foyda beradi?",
+                    "summary": "Terminal bilan ishlash tezlik va nazorat beradi.",
+                    "content": "Terminal (CLI) orqali:\n- papkalar bo‘ylab tez yurish\n- paket o‘rnatish (npm)\n- server ishga tushirish\n- git ishlatish\n\nNega dasturchi uchun shart?\n- ko‘p dev tool’lar terminal orqali ishlaydi.\n- bir xil ishni tez takrorlash mumkin.",
+                    "keyPoints": [
+                        "CLI",
+                        "Automation",
+                        "Dev tools"
+                    ],
+                    "practice": [
+                        "Terminalda hozirgi papkani ko‘rsatadigan buyruqni toping (PowerShell: pwd yoki Get-Location)."
+                    ],
+                    "tags": [
+                        "cli"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L016",
+                    "moduleId": 2,
+                    "order": 6,
+                    "title": "Asosiy buyruqlar: pwd/ls/cd (yurish)",
+                    "summary": "Papka ichiga kirish, chiqish va ro‘yxatni ko‘rishni o‘rganasiz.",
+                    "content": "Linux/macOS:\n- pwd: joriy joy\n- ls: ro‘yxat\n- cd: papkaga o‘tish\n\nWindows PowerShell:\n- pwd / Get-Location\n- dir\n- cd\n\nEslatma:\n- Yo‘l nomida bo‘sh joy bo‘lsa qo‘shtirnoq ishlating: cd \"New folder\"",
+                    "keyPoints": [
+                        "pwd/dir",
+                        "cd",
+                        "Quotes for spaces"
+                    ],
+                    "practice": [
+                        "dir qiling, keyin cd bilan ichkariga kiring, keyin cd .. bilan qayting."
+                    ],
+                    "tags": [
+                        "cli"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L017",
+                    "moduleId": 2,
+                    "order": 7,
+                    "title": "mkdir, touch, rm: yaratish va o‘chirish (ehtiyotkorlik)",
+                    "summary": "Papka/fayl yaratish va o‘chirish buyruqlari hamda xavfsizlik.",
+                    "content": "Linux:\n- mkdir: papka\n- touch: bo‘sh fayl\n- rm: o‘chirish\n\nWindows:\n- mkdir\n- New-Item\n- del / Remove-Item\n\nXAVF:\n- rm -rf kabi buyruqlar qaytarib bo‘lmaydigan o‘chirish qiladi.\n- Har doim 2 marta tekshiring.",
+                    "keyPoints": [
+                        "mkdir",
+                        "touch/New-Item",
+                        "rm xavfi"
+                    ],
+                    "practice": [
+                        "EduPath papkangiz ichida \u0027notes\u0027 papkasini yarating va ichiga 1 ta txt fayl yarating."
+                    ],
+                    "tags": [
+                        "cli",
+                        "security"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L018",
+                    "moduleId": 2,
+                    "order": 8,
+                    "title": "Permissions: r/w/x (Linux) va ruxsatlar logikasi",
+                    "summary": "Nega ba’zan fayl ochilmaydi yoki ishlamaydi — ruxsatlar bilan tushunasiz.",
+                    "content": "Linux’da ruxsatlar:\n- r: o‘qish\n- w: yozish\n- x: ishga tushirish\n\nKim uchun?\n- user / group / others\n\nWindows’da ham ruxsatlar bor, lekin interfeys boshqacha.\n\nServerda:\n- noto‘g‘ri permission — xavfsizlik muammosi.",
+                    "keyPoints": [
+                        "r/w/x",
+                        "user/group/other",
+                        "Security impact"
+                    ],
+                    "practice": [
+                        "Permission nima uchun kerakligini 1 jumlada yozing."
+                    ],
+                    "tags": [
+                        "os",
+                        "security"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L019",
+                    "moduleId": 2,
+                    "order": 9,
+                    "title": "Process va resurslar: Task Manager/Activity Monitor",
+                    "summary": "Kompyuter nega sekinlashadi: CPU/RAM va process bilan tushunasiz.",
+                    "content": "Process — ishlayotgan dastur.\nTask Manager’da:\n- CPU, RAM, Disk usage ko‘rinadi.\n\nAmaliy:\n- Chrome ko‘p tab → RAM\n- Background app’lar → CPU\n\nMuammo yechish:\n- keraksiz process’ni yopish\n- kompyuterni restart qilish",
+                    "keyPoints": [
+                        "Process",
+                        "CPU/RAM usage",
+                        "Troubleshooting"
+                    ],
+                    "practice": [
+                        "Task Manager oching va eng ko‘p RAM yeyayotgan 3 ta appni yozing."
+                    ],
+                    "tags": [
+                        "os"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L020",
+                    "moduleId": 2,
+                    "order": 10,
+                    "title": "Backup 3-2-1: ma’lumotni yo‘qotmaslik",
+                    "summary": "Zaxira olish strategiyasi: 3 nusxa, 2 media, 1 offsite.",
+                    "content": "3-2-1 qoida:\n- 3 nusxa bo‘lsin\n- 2 xil joyda saqlansin (disk + cloud)\n- 1 nusxa boshqa joyda (offsite)\n\nNega kerak?\n- disk buziladi\n- virus/shifrlash bo‘ladi\n- tasodifiy o‘chirish bo‘ladi\n\nMuhim:\n- Backup borligini tekshirish ham kerak: restore test.",
+                    "keyPoints": [
+                        "3-2-1",
+                        "Cloud + local",
+                        "Restore test"
+                    ],
+                    "practice": [
+                        "Telefoningizdagi 1 ta muhim faylni cloud’ga zaxira qiling."
+                    ],
+                    "tags": [
+                        "security",
+                        "files"
+                    ],
+                    "estimatedMinutes": 10
+                }
+            ],
+            "quiz": {
+                "id": "QZ02",
+                "moduleId": 2,
+                "title": "Modul 2 testi (10 savol)",
+                "passScorePercent": 70,
+                "questions": [
+                    {
+                        "id": "QZ02-1",
+                        "type": "mcq",
+                        "question": "Papka (folder) nima?",
+                        "options": [
+                            "Fayllarni tartiblash uchun konteyner",
+                            "Internet tezligi",
+                            "CPU turi",
+                            "Parol turi"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-2",
+                        "type": "mcq",
+                        "question": "Absolute path qayerdan boshlanadi?",
+                        "options": [
+                            "Root/ildizdan",
+                            "Joriy papkadan",
+                            "Faqat URLdan",
+                            "Faqat USBdan"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-3",
+                        "type": "mcq",
+                        "question": "Relative path nimani bildiradi?",
+                        "options": [
+                            "Joriy joyga nisbatan",
+                            "Har doim rootdan",
+                            "Faqat clouddan",
+                            "Faqat D: diskdan"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-4",
+                        "type": "mcq",
+                        "question": "Terminalda joriy joyni ko\u0027rish uchun Windows\u0027da buyruq?",
+                        "options": [
+                            "pwd yoki Get-Location",
+                            "git",
+                            "npm",
+                            "ping"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-5",
+                        "type": "mcq",
+                        "question": "cd buyrugi nima qiladi?",
+                        "options": [
+                            "Papka o\u0027zgartiradi",
+                            "Fayl o\u0027chiradi",
+                            "Internet tekshiradi",
+                            "Parol yaratadi"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-6",
+                        "type": "mcq",
+                        "question": "File extension nimani bildiradi?",
+                        "options": [
+                            "Fayl turini",
+                            "Disk hajmini",
+                            "Wi-Fi tezligini",
+                            "CPU chastotasini"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-7",
+                        "type": "mcq",
+                        "question": "r/w/x nimani anglatadi?",
+                        "options": [
+                            "Read/Write/Execute",
+                            "Run/Wait/Exit",
+                            "Right/Wrong/Extra",
+                            "Router/WiFi/Xbox"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-8",
+                        "type": "mcq",
+                        "question": "Process nima?",
+                        "options": [
+                            "Ishlayotgan dastur",
+                            "Disk turi",
+                            "IP manzil",
+                            "Fayl kengaytma"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-9",
+                        "type": "mcq",
+                        "question": "3-2-1 backup qoidasi to\u0027g\u0027ri variant?",
+                        "options": [
+                            "3 nusxa, 2 media, 1 offsite",
+                            "3 kun, 2 oy, 1 yil",
+                            "3 user, 2 admin, 1 guest",
+                            "3 disk, 2 USB, 1 printer"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ02-10",
+                        "type": "mcq",
+                        "question": "Papka nomida bo\u0027sh joy bo\u0027lsa terminalda qanday yoziladi?",
+                        "options": [
+                            "Qo\u0027shtirnoq bilan",
+                            "Hech farqi yo\u0027q",
+                            "Faqat katta harf",
+                            "Faqat raqam"
+                        ],
+                        "answerIndex": 0
+                    }
+                ]
+            },
+            "id": 2
+        },
+        {
+            "moduleId": 3,
+            "title": "HTML asoslari",
+            "description": "Web sahifalar tuzilishi, teglar, atributlar va semantik HTML.",
+            "lessons": [
+                {
+                    "id": "L021",
+                    "moduleId": 3,
+                    "order": 1,
+                    "title": "HTML nima va nima uchun kerak?",
+                    "summary": "HTML — web sahifalarning skeleti. Brauzer HTMLni qanday ko'rsatishini tushunasiz.",
+                    "content": "HTML (HyperText Markup Language) — web sahifalarning asosiy tili.\n\nHTML nima qiladi?\n- Sahifa tuzilishini belgilaydi\n- Matn, rasm, video joylashtiradi\n- Havolalar orqali sahifalarni bog'laydi\n\nMuhim:\n- HTML — dasturlash tili EMAS, markup (belgilash) tili.\n- Brauzer HTML kodini o'qib, ekranga chiqaradi.",
+                    "keyPoints": [
+                        "HTML = Markup Language",
+                        "Sahifa tuzilishi",
+                        "Brauzer HTMLni render qiladi"
+                    ],
+                    "practice": [
+                        "Biror web sahifani oching va Ctrl+U bosib HTML kodini ko'ring."
+                    ],
+                    "tags": [
+                        "html",
+                        "intro"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L022",
+                    "moduleId": 3,
+                    "order": 2,
+                    "title": "HTML hujjat tuzilishi",
+                    "summary": "<!DOCTYPE>, <html>, <head>, <body> teglarini tushunasiz.",
+                    "content": "Har bir HTML hujjat shu tuzilishda bo'ladi:\n\n<!DOCTYPE html> — brauzerga HTML5 ekanini bildiradi\n<html> — butun sahifa\n<head> — meta ma'lumotlar (title, charset)\n<body> — ko'rinadigan kontent\n\nMisol:\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Mening sahifam</title>\n</head>\n<body>\n  <h1>Salom!</h1>\n</body>\n</html>",
+                    "keyPoints": [
+                        "DOCTYPE",
+                        "html/head/body",
+                        "Asosiy struktura"
+                    ],
+                    "practice": [
+                        "Bo'sh HTML fayl yarating va asosiy strukturani yozing."
+                    ],
+                    "tags": [
+                        "html",
+                        "structure"
+                    ],
+                    "estimatedMinutes": 12
+                },
+                {
+                    "id": "L023",
+                    "moduleId": 3,
+                    "order": 3,
+                    "title": "Teglar va atributlar",
+                    "summary": "Teg nima, atribut nima, qanday yoziladi.",
+                    "content": "Teg — <...> ichida yoziladigan buyruq.\n\nIkki tur:\n- Juft: <p>...</p>\n- Yolg'iz: <br>, <img>\n\nAtribut — tegga qo'shimcha ma'lumot beradi:\n<a href=\"url\">Link</a>\n<img src=\"rasm.jpg\" alt=\"Rasm\">\n\nMuhim atributlar:\n- id, class, src, href, alt",
+                    "keyPoints": [
+                        "Juft va yolg'iz teglar",
+                        "Atributlar",
+                        "id, class, src, href"
+                    ],
+                    "practice": [
+                        "3 xil teg yozing: biri juft, biri yolg'iz, biri atributli."
+                    ],
+                    "tags": [
+                        "html",
+                        "basics"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L024",
+                    "moduleId": 3,
+                    "order": 4,
+                    "title": "Sarlavhalar: h1 - h6",
+                    "summary": "Sarlavha darajalari va SEOga ta'siri.",
+                    "content": "HTML'da 6 ta sarlavha darajasi bor:\n\n<h1> — eng katta (sahifada 1 ta bo'lsin)\n<h2> — bo'limlar\n<h3> — kichik bo'limlar\n...\n<h6> — eng kichik\n\nSEO uchun muhim:\n- h1 sahifa asosiy mavzusini bildiradi\n- Hierarxiyani saqlash kerak",
+                    "keyPoints": [
+                        "h1 - h6",
+                        "Hierarxiya",
+                        "SEO"
+                    ],
+                    "practice": [
+                        "h1 dan h6 gacha sarlavhalar yozing va brauzerda ko'ring."
+                    ],
+                    "tags": [
+                        "html",
+                        "seo"
+                    ],
+                    "estimatedMinutes": 8
+                },
+                {
+                    "id": "L025",
+                    "moduleId": 3,
+                    "order": 5,
+                    "title": "Paragraf va matn formatlash",
+                    "summary": "<p>, <strong>, <em>, <br> teglarini o'rganasiz.",
+                    "content": "Asosiy matn teglari:\n\n<p> — paragraf\n<strong> — qalin (bold)\n<em> — kursiv (italic)\n<br> — yangi qator\n<hr> — gorizontal chiziq\n\nMisol:\n<p>Bu <strong>muhim</strong> va <em>qiziq</em> matn.</p>",
+                    "keyPoints": [
+                        "p, strong, em",
+                        "br, hr",
+                        "Matn formatlash"
+                    ],
+                    "practice": [
+                        "Bir paragraf yozing va ichida qalin va kursiv so'zlar ishlating."
+                    ],
+                    "tags": [
+                        "html",
+                        "text"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L026",
+                    "moduleId": 3,
+                    "order": 6,
+                    "title": "Ro'yxatlar: ul, ol, li",
+                    "summary": "Tartibli va tartibsiz ro'yxatlar.",
+                    "content": "Ikki tur ro'yxat:\n\n<ul> — tartibsiz (nuqtali)\n<ol> — tartibli (raqamli)\n<li> — ro'yxat elementi\n\nMisol:\n<ul>\n  <li>HTML</li>\n  <li>CSS</li>\n  <li>JavaScript</li>\n</ul>\n\nIchma-ich ro'yxat ham mumkin.",
+                    "keyPoints": [
+                        "ul - unordered",
+                        "ol - ordered",
+                        "li - list item"
+                    ],
+                    "practice": [
+                        "O'zingiz o'rganmoqchi bo'lgan 5 ta texnologiya ro'yxatini yarating."
+                    ],
+                    "tags": [
+                        "html",
+                        "lists"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L027",
+                    "moduleId": 3,
+                    "order": 7,
+                    "title": "Havolalar: a tegi",
+                    "summary": "Sahifalar orasida bog'lanish, href atributi.",
+                    "content": "<a> tegi havola yaratadi:\n\n<a href=\"https://google.com\">Google</a>\n\nMuhim atributlar:\n- href — manzil\n- target=\"_blank\" — yangi tabda ochish\n- title — hoverdagi matn\n\nIchki havolalar:\n<a href=\"#section1\">Bo'limga o'tish</a>",
+                    "keyPoints": [
+                        "a href",
+                        "target _blank",
+                        "Ichki havolalar"
+                    ],
+                    "practice": [
+                        "3 ta havola yarating: biri tashqi, biri ichki, biri yangi tabda ochiluvchi."
+                    ],
+                    "tags": [
+                        "html",
+                        "links"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L028",
+                    "moduleId": 3,
+                    "order": 8,
+                    "title": "Rasmlar: img tegi",
+                    "summary": "Rasm qo'yish, src va alt atributlari.",
+                    "content": "<img> — rasm qo'yish uchun yolg'iz teg:\n\n<img src=\"rasm.jpg\" alt=\"Tavsif\">\n\nMuhim atributlar:\n- src — rasm manzili\n- alt — rasm ko'rinmasa ko'rsatiladigan matn (SEO uchun ham muhim)\n- width, height — o'lchamlar\n\nEslatma: alt bo'lmasa SEO va accessibility yomonlashadi.",
+                    "keyPoints": [
+                        "img src alt",
+                        "width height",
+                        "Accessibility"
+                    ],
+                    "practice": [
+                        "Internetdan rasm manzili olib, sahifangizga qo'ying."
+                    ],
+                    "tags": [
+                        "html",
+                        "media"
+                    ],
+                    "estimatedMinutes": 10
+                },
+                {
+                    "id": "L029",
+                    "moduleId": 3,
+                    "order": 9,
+                    "title": "Div va Span",
+                    "summary": "Konteyner teglar: bloklash va inline.",
+                    "content": "<div> — block element (yangi qatordan boshlanadi)\n<span> — inline element (bir qatorda turadi)\n\nNima uchun kerak?\n- CSS bilan styling uchun gruppalash\n- Layout yaratish uchun\n\nMisol:\n<div class=\"card\">\n  <span class=\"title\">Sarlavha</span>\n</div>",
+                    "keyPoints": [
+                        "div = block",
+                        "span = inline",
+                        "Container"
+                    ],
+                    "practice": [
+                        "div ichida 2 ta span yarating va brauzerda ko'ring."
+                    ],
+                    "tags": [
+                        "html",
+                        "layout"
+                    ],
+                    "estimatedMinutes": 9
+                },
+                {
+                    "id": "L030",
+                    "moduleId": 3,
+                    "order": 10,
+                    "title": "Semantik HTML",
+                    "summary": "header, nav, main, section, article, footer.",
+                    "content": "Semantik teglar ma'no beradi:\n\n<header> — sahifa/bo'lim boshi\n<nav> — navigatsiya\n<main> — asosiy kontent\n<section> — bo'lim\n<article> — mustaqil maqola\n<footer> — sahifa pastki qismi\n\nFoyda:\n- SEO yaxshilanadi\n- Accessibility oshadi\n- Kod o'qilishi oson",
+                    "keyPoints": [
+                        "header, nav, main",
+                        "section, article, footer",
+                        "SEO va Accessibility"
+                    ],
+                    "practice": [
+                        "Oddiy sahifa strukturasini semantik teglar bilan yarating."
+                    ],
+                    "tags": [
+                        "html",
+                        "semantic",
+                        "seo"
+                    ],
+                    "estimatedMinutes": 12
+                }
+            ],
+            "quiz": {
+                "id": "QZ03",
+                "moduleId": 3,
+                "title": "HTML asoslari testi (20 savol)",
+                "passScorePercent": 70,
+                "questions": [
+                    {
+                        "id": "QZ03-1",
+                        "type": "mcq",
+                        "question": "HTML nimani anglatadi?",
+                        "options": [
+                            "HyperText Markup Language",
+                            "High Tech Modern Language",
+                            "Home Tool Markup Language",
+                            "Hyper Transfer Markup Link"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-2",
+                        "type": "mcq",
+                        "question": "HTML qaysi turdagi til?",
+                        "options": [
+                            "Markup (belgilash) tili",
+                            "Dasturlash tili",
+                            "Ma'lumotlar bazasi tili",
+                            "Operatsion tizim"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-3",
+                        "type": "mcq",
+                        "question": "<!DOCTYPE html> nima uchun kerak?",
+                        "options": [
+                            "Brauzerga HTML5 ekanini bildirish",
+                            "Sahifani yopish",
+                            "Rasm qo'yish",
+                            "CSS ulash"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-4",
+                        "type": "mcq",
+                        "question": "<head> tegi ichida nima bo'ladi?",
+                        "options": [
+                            "Meta ma'lumotlar (title, charset)",
+                            "Asosiy kontent",
+                            "Rasmlar",
+                            "Footer"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-5",
+                        "type": "mcq",
+                        "question": "<body> tegi ichida nima bo'ladi?",
+                        "options": [
+                            "Ko'rinadigan kontent",
+                            "Faqat meta teglar",
+                            "Faqat title",
+                            "Faqat stil"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-6",
+                        "type": "mcq",
+                        "question": "Qaysi teg yolg'iz (self-closing)?",
+                        "options": [
+                            "<br>",
+                            "<p>",
+                            "<div>",
+                            "<a>"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-7",
+                        "type": "mcq",
+                        "question": "Atribut nima?",
+                        "options": [
+                            "Tegga qo'shimcha ma'lumot",
+                            "Yangi sahifa",
+                            "CSS qoidasi",
+                            "JavaScript funksiya"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-8",
+                        "type": "mcq",
+                        "question": "<h1> tegi nima uchun ishlatiladi?",
+                        "options": [
+                            "Eng katta sarlavha",
+                            "Paragraf",
+                            "Havola",
+                            "Rasm"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-9",
+                        "type": "mcq",
+                        "question": "Sahifada nechta <h1> bo'lishi kerak?",
+                        "options": [
+                            "1 ta",
+                            "Cheksiz",
+                            "Hech biri",
+                            "Faqat 6 ta"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-10",
+                        "type": "mcq",
+                        "question": "<strong> tegi nima qiladi?",
+                        "options": [
+                            "Matnni qalin qiladi",
+                            "Matnni kursiv qiladi",
+                            "Matnni o'chiradi",
+                            "Havola yaratadi"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-11",
+                        "type": "mcq",
+                        "question": "<em> tegi nima qiladi?",
+                        "options": [
+                            "Matnni kursiv qiladi",
+                            "Matnni qalin qiladi",
+                            "Ro'yxat yaratadi",
+                            "Sahifani yuklaydi"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-12",
+                        "type": "mcq",
+                        "question": "<ul> tegi qanday ro'yxat yaratadi?",
+                        "options": [
+                            "Tartibsiz (nuqtali)",
+                            "Tartibli (raqamli)",
+                            "Jadval",
+                            "Havola"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-13",
+                        "type": "mcq",
+                        "question": "<ol> tegi qanday ro'yxat yaratadi?",
+                        "options": [
+                            "Tartibli (raqamli)",
+                            "Tartibsiz (nuqtali)",
+                            "Navigatsiya",
+                            "Footer"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-14",
+                        "type": "mcq",
+                        "question": "<a href='...'> tegi nima yaratadi?",
+                        "options": [
+                            "Havola",
+                            "Rasm",
+                            "Paragraf",
+                            "Sarlavha"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-15",
+                        "type": "mcq",
+                        "question": "target='_blank' atributi nima qiladi?",
+                        "options": [
+                            "Yangi tabda ochadi",
+                            "Sahifani yopadi",
+                            "Rasmni kattalashtiradi",
+                            "Matnni o'chiradi"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-16",
+                        "type": "mcq",
+                        "question": "<img> tegining muhim atributi qaysi?",
+                        "options": [
+                            "src va alt",
+                            "href va target",
+                            "type va value",
+                            "action va method"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-17",
+                        "type": "mcq",
+                        "question": "alt atributi nima uchun kerak?",
+                        "options": [
+                            "Rasm ko'rinmasa tavsif ko'rsatish",
+                            "Rasmni kattalashtirish",
+                            "Sahifani yuklash",
+                            "CSS qo'shish"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-18",
+                        "type": "mcq",
+                        "question": "<div> va <span> farqi nima?",
+                        "options": [
+                            "div block, span inline",
+                            "div inline, span block",
+                            "Ikkalasi bir xil",
+                            "div faqat CSS uchun"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-19",
+                        "type": "mcq",
+                        "question": "Semantik HTML nima uchun muhim?",
+                        "options": [
+                            "SEO va Accessibility yaxshilanadi",
+                            "Sahifa tezroq yuklanadi",
+                            "Faqat dizayn uchun",
+                            "JavaScript ishlatish uchun"
+                        ],
+                        "answerIndex": 0
+                    },
+                    {
+                        "id": "QZ03-20",
+                        "type": "mcq",
+                        "question": "Qaysi teg semantik teg?",
+                        "options": [
+                            "<header>",
+                            "<div>",
+                            "<span>",
+                            "<b>"
+                        ],
+                        "answerIndex": 0
+                    }
+                ]
+            },
+            "id": 3
+        }
+    ]
+}
